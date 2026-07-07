@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: dodgerblue;
+            margin: 0;
+        }
+        .Main
+        {
+            width: 40vw;
+            height: 50vh;
+        background-color: #fff4f4;
+        position: relative;
+        left: 30vw;
+        top:50px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="Main">
+        <h1>Local Storage</h1>
+        <input type="text" id="userkey" placeholder="Enter Title">
+        <input type="text" id="userdata" placeholder="Enter Value">
+        
+        <button onclick="addData()">Add</button>
+        <div id="returnitem">
+
+        </div>
+
+    </div>
+
+    <script>
+        function addData(){
+            let userValue = document.getElementById("userdata").value;
+            let userTitle = document.getElementById("userkey").value;
+            console.log(userValue);
+            
+            localStorage.setItem(userTitle,userValue);
+            let items = localStorage.getItem(userTitle);
+            console.log(items)
+            document.getElementById("returnitem").innerText= userTitle + " : " + items;
+            
+        }
+    </script>
+    
+</body>
+</html>

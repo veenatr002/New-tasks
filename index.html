@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #text1
+        {
+            background-color: rgb(27, 30, 30);
+            text-align: center;
+            color: white;
+        }
+       #b1
+       {
+        background-color: blue;
+        width: 300px;
+        color: white;
+        border-radius: 20px;
+        text-align: center;
+        padding: 10px;
+       }
+       #b2
+       {
+        background-color: brown;
+         width: 300px;
+        color: white;
+        border-radius: 20px;
+        text-align: center;
+        padding: 10px;
+       }
+    </style>
+</head>
+<body>
+    <div >
+        <h2 id="text1">Lighting Mode</h2>
+        <button id="b1" onclick="">Red</button>
+        <button id="b2" onclick="">Green</button>
+
+    </div>
+</body>
+<script>
+    document.getElementById("b1").onclick = function (){
+        document.getElementById("text1").style.backgroundColor = "red"
+         document.getElementById("text1").style.color = "white"
+    }
+     document.getElementById("b2").onclick = function (){
+       document.getElementById("text1").style.backgroundColor = "Green"
+         document.getElementById("text1").style.color = "white"
+    }
+</script>
+</html>
